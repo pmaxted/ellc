@@ -1,17 +1,21 @@
-1.9.1 (2025-11-12)
+1.9.2 (2026-12-25)
+~~~~~~~~~~~~~~~~~~~
+- Fix issue #36 "rv: n_int > 1 with flux_weighted=False raises IndexError"
+
+1.9.1 (2026-11-12)
 ~~~~~~~~~~~~~~~~~~~
 - Fix issue #31 "Flux-weighted RV spot term is too large"
 
-1.9.0 (2025-11-07)
+1.9.0 (2026-11-07)
 ~~~~~~~~~~~~~~~~~~~
 - Migrate to meson.build for installation.
 
-1.8.15 (2025-09-24)
+1.8.15 (2026-09-24)
 ~~~~~~~~~~~~~~~~~~~
  - Fix n_int > 1 returns unsmeared flux at t - t_exp/2 (lc, fluxes, rv)
    (#23)
 
-1.8.11 (2025-06-22)
+1.8.11 (2026-06-22)
 ~~~~~~~~~~~~~~~~~~~
  - reduce initial search range for brent on line 1608 of stellar.f90 to avoid
    bug where wrong theta value is found for some (extreme) cases.
