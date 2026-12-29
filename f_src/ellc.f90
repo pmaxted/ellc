@@ -499,8 +499,8 @@ dorv = .false.
 dolite = .false.
 ! Semi-major axis in units of light-days
 if (binary_pars(8) >  0.0d0) then
-  alite1 = binary_pars(8)*qfac1 * solar_radius/iau_c/8.64d4
-  alite2 = binary_pars(8)*qfac2 * solar_radius/iau_c/8.64d4
+  alite1 = binary_pars(8) * solar_radius/iau_c/8.64d4
+  alite2 = binary_pars(8) * solar_radius/iau_c/8.64d4
   ! Correction to T_0 for light travel time - see Borkovits et al., 
   !   2015MNRAS.448..946B, equation (25)
   dltte = alite2*sini_0*(qmass1-1.0d0)/(qmass1+1.0d0) & 
@@ -1954,8 +1954,8 @@ if ((omdot /= 0.0d0).and.(verbose >= v_user)) then
   print *,'ellc: p_sid = ',p_sid
 endif
 didt = binary_pars(22)*dtor
-alite1 = binary_pars(8)*qfac1 * solar_radius/iau_c/8.64d4
-alite2 = binary_pars(8)*qfac2 * solar_radius/iau_c/8.64d4
+alite1 = binary_pars(8) * solar_radius/iau_c/8.64d4
+alite2 = binary_pars(8) * solar_radius/iau_c/8.64d4
 ! Correction to T_0 for light travel time - see Borkovits et al., 
 !   2015MNRAS.448..946B, equation (25)
 dltte = alite2*sini_0*(qmass1-1.0d0)/(qmass1+1.0d0) & 
